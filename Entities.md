@@ -1,1 +1,1 @@
-* Suiscribe Club
+* [Suiscribe Club](https://github.com/Nickolai-Brennan/byGRIMMInc/wiki/Suiscribe-Club)
